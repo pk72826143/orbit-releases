@@ -1,0 +1,10 @@
+{
+  "format": "OrbitUpdate1",
+  "channel": "preview",
+  "packageName": "dev.orbit.preview.rc",
+  "versionName": "1.0.0-rc3",
+  "versionCode": 15,
+  "size": 174141132,
+  "sha256": "f9f0565b3e6b75399ec4f65d4d84458e3ffcce65441acf34897cfbe598a14266",
+  "url": "https://github.com/pk72826143/orbit-releases/releases/download/v1.0.0-rc3/Orbit-1.0.0-RC3-Universal.apk"
+}
