@@ -2,10 +2,10 @@
   "format": "OrbitUpdate2",
   "channel": "preview",
   "packageName": "dev.orbit.preview.rc",
-  "versionName": "1.0.0-rc26",
-  "versionCode": 38,
-  "size": 110373002,
-  "sha256": "25695acd54462439964f285b877620400655564b4f9a8420c8e29aeb2f26eeb3",
-  "url": "https://github.com/pk72826143/orbit-releases/releases/download/v1.0.0-rc26/Orbit-1.0.0-RC26-ARM64.apk",
+  "versionName": "1.0.0-rc27",
+  "versionCode": 39,
+  "size": 110377098,
+  "sha256": "5122839372fd534c41b649100ffb43a8dcf3d8f17df2ab50c68a61f088487cc7",
+  "url": "https://github.com/pk72826143/orbit-releases/releases/download/v1.0.0-rc27/Orbit-1.0.0-RC27-ARM64.apk",
   "abi": "arm64-v8a"
 }
