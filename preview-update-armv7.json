@@ -2,10 +2,10 @@
   "format": "OrbitUpdate2",
   "channel": "preview",
   "packageName": "dev.orbit.preview.rc",
-  "versionName": "1.0.0-rc23",
-  "versionCode": 35,
-  "size": 106330292,
-  "sha256": "ba1b854603c1f8e2dc0d575b5eef86faa7b1231cdcbf7f32c2f98377ebbf4386",
-  "url": "https://github.com/pk72826143/orbit-releases/releases/download/v1.0.0-rc23/Orbit-1.0.0-RC23-ARMv7.apk",
+  "versionName": "1.0.0-rc24",
+  "versionCode": 36,
+  "size": 106334388,
+  "sha256": "d901f346d4fb2397b3b249c3e163bc3a6b40bd9ba1d8f12f63bb910d189ef6ac",
+  "url": "https://github.com/pk72826143/orbit-releases/releases/download/v1.0.0-rc24/Orbit-1.0.0-RC24-ARMv7.apk",
   "abi": "armeabi-v7a"
 }
